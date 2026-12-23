@@ -8,7 +8,8 @@
 
 - [Windows x64 EXE 安装包（v3.3.2）](https://github.com/evanlee666/PakePlus/releases/download/fbcccaabcce/Silverroom_3.3.2_x64-setup.exe)（23.5 MiB）
 - [Windows x64 MSI 安装包（v3.3.2）](https://github.com/evanlee666/PakePlus/releases/download/fbcccaabcce/Silverroom_3.3.2_x64_en-US.msi)
-- [完整发布页（v3.3.2）](https://github.com/evanlee666/PakePlus/releases/tag/fbcccaabcce)
+- [银室 v3.3.2 正式发布页](https://github.com/evanlee666/film-rebate/releases/tag/v3.3.2)
+- [PakePlus 原始构建发布页](https://github.com/evanlee666/PakePlus/releases/tag/fbcccaabcce)
 
 EXE 安装包 SHA-256
 
