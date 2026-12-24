@@ -15,6 +15,21 @@ EXE 安装包 SHA-256
 
 `84816b410a3ee03dce2cfcabf649349f50b40d14fa3c317201875367cbc6f9fe`
 
+### Windows x64 MCP 版
+
+支持 MCP 的原生安装包文件名为 `Silverroom-3.3.2-Windows-x64-MCP.msi`。可在[银室 v3.3.2 发布页](https://github.com/evanlee666/film-rebate/releases/tag/v3.3.2)查看可用下载。PakePlus 生成的 EXE 和 MSI 安装包不含 MCP 服务。
+
+1. 安装 MCP 版，双击桌面的 **Silverroom (MCP)** 图标即可编辑照片。
+2. 如需接入 Codex，把下面的配置加入 `config.toml`，并将用户名或安装目录替换为实际路径。
+3. 重启 Codex，在银室窗口授权要处理的图片。首次连接可以调用 `status` 查询授权状态。需要导出时，在银室选择本地目录。
+
+```toml
+[mcp_servers.silverroom]
+command = 'C:\Users\你的用户名\AppData\Local\Silverroom\银室 · Silverroom.exe'
+args = ["--mcp"]
+startup_timeout_sec = 45
+```
+
 ### v3.3.2 更新内容
 
 - 优化真实彩色负片反相与橙色色罩校正，加入有效画面识别和片基连续性检测。
