@@ -6,18 +6,11 @@
 
 适用于 Intel 或 AMD 64 位 Windows 电脑。
 
-- [Windows x64 EXE 安装包（v3.3.2）](https://github.com/evanlee666/PakePlus/releases/download/fbcccaabcce/Silverroom_3.3.2_x64-setup.exe)（23.5 MiB）
-- [Windows x64 MSI 安装包（v3.3.2）](https://github.com/evanlee666/PakePlus/releases/download/fbcccaabcce/Silverroom_3.3.2_x64_en-US.msi)
 - [银室 v3.3.2 正式发布页](https://github.com/evanlee666/film-rebate/releases/tag/v3.3.2)
-- [PakePlus 原始构建发布页](https://github.com/evanlee666/PakePlus/releases/tag/fbcccaabcce)
-
-EXE 安装包 SHA-256
-
-`84816b410a3ee03dce2cfcabf649349f50b40d14fa3c317201875367cbc6f9fe`
 
 ### Windows x64 MCP 版
 
-支持 MCP 的原生安装包文件名为 `Silverroom-3.3.2-Windows-x64-MCP.msi`。可在[银室 v3.3.2 发布页](https://github.com/evanlee666/film-rebate/releases/tag/v3.3.2)查看可用下载。PakePlus 生成的 EXE 和 MSI 安装包不含 MCP 服务。
+支持 MCP 的安装包文件名为 `Silverroom-3.3.2-Windows-x64-MCP.msi`，下载入口将在发布附件上传成功后开放。
 
 1. 安装 MCP 版，双击桌面的 **Silverroom (MCP)** 图标即可编辑照片。
 2. 如需接入 Codex，把下面的配置加入 `config.toml`，并将用户名或安装目录替换为实际路径。
