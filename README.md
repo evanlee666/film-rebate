@@ -2,12 +2,22 @@
 
 银室是一款面向胶片摄影与数码摄影的 Windows 本地数字暗房。由原片边胶片边框编辑器发展而来，集真实底片反相、RAW 调色、数码仿胶片、135/120 边框、拍立得相纸和批量导出于一体。
 
-## 最新版本 v3.3.2
+## 最新版本 v3.5.0
 
 适用于 Intel 或 AMD 64 位 Windows 电脑。
 
-- [Windows x64 安装包（含MCP）](https://github.com/evanlee666/film-rebate/releases/download/v3.3.2/Silverroom-3.3.2-Windows-x64-MCP.msi)（21.0 MiB）
-- [银室 v3.3.2 正式发布页](https://github.com/evanlee666/film-rebate/releases/tag/v3.3.2)
+- [Windows x64 安装包（含 MCP）](https://github.com/evanlee666/film-rebate/releases/download/v3.5.0/Silverroom-3.5.0-Windows-x64-MCP.msi)（80.63 MiB）
+- [Windows x64 原生便携 ZIP（含 MCP）](https://github.com/evanlee666/film-rebate/releases/download/v3.5.0/Silverroom-v3.5.0-Windows-x64.zip)（80.58 MiB）
+- [PakePlus ZIP](https://github.com/evanlee666/film-rebate/releases/download/v3.5.0/Silverroom-v3.5.0-PakePlus.zip)（80.26 MiB，不含原生 MCP 和原生更新助手）
+- [SHA-256 校验清单](https://github.com/evanlee666/film-rebate/releases/download/v3.5.0/SHA256SUMS.txt)
+- [银室 v3.5.0 正式发布页](https://github.com/evanlee666/film-rebate/releases/tag/v3.5.0)
+
+### v3.5.0 更新内容
+
+- 重构 WebGL2 GPU 渲染，优化 RAW 导入、负片翻正、切图、蒙版和调色响应。
+- 后台 GPU 分块导出，保留 16 位 TIFF 精度，遇到 GPU 错误时安全回退 CPU。
+- 修复在线更新确认、进度反馈及 GitHub API 限流后的校验清单回退机制。
+- 若旧版自身的更新器无法开始下载，请首次手动安装或解压 v3.5.0，再使用新版更新器。升级前建议备份项目。
 
 ### Windows x64 MCP 版
 
