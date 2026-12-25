@@ -12,6 +12,8 @@
 - [SHA-256 校验清单](https://github.com/evanlee666/film-rebate/releases/download/v3.5.0/SHA256SUMS.txt)
 - [银室 v3.5.0 正式发布页](https://github.com/evanlee666/film-rebate/releases/tag/v3.5.0)
 
+> **旧版本升级提示（v3.4.6 及更早的 Windows 原生版）**：如果程序提示 GitHub API 403/429、找不到安装按钮，或点击更新后无法继续，请从上方下载 v3.5.0 完整安装包或原生便携 ZIP。这是旧程序内置更新器的限制，并非发行文件缺失。先保存项目并退出旧版，安装新版或解压至独立普通软件目录，再打开新版确认项目恢复；请勿清除原照片或应用数据。完成这一次手动升级后，可使用 v3.5.0 已修复的更新机制。
+
 ### v3.5.0 更新内容
 
 - 重构 WebGL2 GPU 渲染，优化 RAW 导入、负片翻正、切图、蒙版和调色响应。
