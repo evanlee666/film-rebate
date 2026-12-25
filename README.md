@@ -2,17 +2,24 @@
 
 银室是一款面向胶片摄影与数码摄影的 Windows 本地数字暗房。由原片边胶片边框编辑器发展而来，集真实底片反相、RAW 调色、数码仿胶片、135/120 边框、拍立得相纸和批量导出于一体。
 
-## 最新版本 v3.5.0
+## 最新版本 v3.5.1
 
 适用于 Intel 或 AMD 64 位 Windows 电脑。
 
-- [Windows x64 安装包（含 MCP）](https://github.com/evanlee666/film-rebate/releases/download/v3.5.0/Silverroom-3.5.0-Windows-x64-MCP.msi)（80.63 MiB）
-- [Windows x64 原生便携 ZIP（含 MCP）](https://github.com/evanlee666/film-rebate/releases/download/v3.5.0/Silverroom-v3.5.0-Windows-x64.zip)（80.58 MiB）
-- [PakePlus ZIP](https://github.com/evanlee666/film-rebate/releases/download/v3.5.0/Silverroom-v3.5.0-PakePlus.zip)（80.26 MiB，不含原生 MCP 和原生更新助手）
-- [SHA-256 校验清单](https://github.com/evanlee666/film-rebate/releases/download/v3.5.0/SHA256SUMS.txt)
-- [银室 v3.5.0 正式发布页](https://github.com/evanlee666/film-rebate/releases/tag/v3.5.0)
+- [Windows x64 安装包（含 MCP）](https://github.com/evanlee666/film-rebate/releases/download/v3.5.1/Silverroom-3.5.1-Windows-x64-MCP.msi)（80.61 MiB）
+- [Windows x64 原生便携 ZIP（含 MCP）](https://github.com/evanlee666/film-rebate/releases/download/v3.5.1/Silverroom-v3.5.1-Windows-x64.zip)（80.56 MiB）
+- [PakePlus ZIP](https://github.com/evanlee666/film-rebate/releases/download/v3.5.1/Silverroom-v3.5.1-PakePlus.zip)（80.26 MiB，不含原生 MCP 和原生更新助手）
+- [SHA-256 校验清单](https://github.com/evanlee666/film-rebate/releases/download/v3.5.1/SHA256SUMS.txt)
+- [静态签名更新清单](https://github.com/evanlee666/film-rebate/releases/latest/download/update.json)
+- [银室 v3.5.1 正式发布页](https://github.com/evanlee666/film-rebate/releases/tag/v3.5.1)
 
-> **旧版本升级提示（v3.4.6 及更早的 Windows 原生版）**：如果程序提示 GitHub API 403/429、找不到安装按钮，或点击更新后无法继续，请从上方下载 v3.5.0 完整安装包或原生便携 ZIP。这是旧程序内置更新器的限制，并非发行文件缺失。先保存项目并退出旧版，安装新版或解压至独立普通软件目录，再打开新版确认项目恢复；请勿清除原照片或应用数据。完成这一次手动升级后，可使用 v3.5.0 已修复的更新机制。
+> **旧版本升级提示（v3.4.6 及更早的 Windows 原生版）**：如果程序提示 GitHub API 403/429、找不到安装按钮，或点击更新后无法继续，请从上方下载 v3.5.1 完整安装包或原生便携 ZIP。这是旧程序内置更新器的限制，并非发行文件缺失。先保存项目并退出旧版，安装新版或解压至独立普通软件目录，再打开新版确认项目恢复；请勿清除原照片或应用数据。完成这一次手动升级后，可使用 v3.5.1 的静态签名更新机制。
+
+### v3.5.1 更新内容
+
+- Windows 原生更新器优先使用静态签名清单，正常更新不依赖 GitHub Releases REST API。
+- 签名校验、SHA-256 校验、安装前项目保存及失败回滚。
+- 修复窗口标题版本号，统一为 v3.5.1；保留 v3.5.0 GPU 渲染功能。
 
 ### v3.5.0 更新内容
 
