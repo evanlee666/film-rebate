@@ -2,18 +2,25 @@
 
 银室是一款面向胶片摄影与数码摄影的 Windows 本地数字暗房。由原片边胶片边框编辑器发展而来，集真实底片反相、RAW 调色、数码仿胶片、135/120 边框、拍立得相纸和批量导出于一体。
 
-## 最新版本 v3.5.2
+## 最新版本 v3.5.8
 
 适用于 Intel 或 AMD 64 位 Windows 电脑。
 
-- [Windows x64 安装包（含 MCP）](https://github.com/evanlee666/film-rebate/releases/download/v3.5.2/Silverroom-3.5.2-Windows-x64-MCP.msi)（80.64 MiB）
-- [Windows x64 原生便携 ZIP（含 MCP）](https://github.com/evanlee666/film-rebate/releases/download/v3.5.2/Silverroom-v3.5.2-Windows-x64.zip)（80.59 MiB）
-- [PakePlus ZIP](https://github.com/evanlee666/film-rebate/releases/download/v3.5.2/Silverroom-v3.5.2-PakePlus.zip)（80.26 MiB，不含原生 MCP 和原生更新助手）
-- [SHA-256 校验清单](https://github.com/evanlee666/film-rebate/releases/download/v3.5.2/SHA256SUMS.txt)
+- [Windows x64 安装包（含 MCP）](https://github.com/evanlee666/film-rebate/releases/download/v3.5.8/Silverroom-3.5.8-Windows-x64-MCP.msi)（80.71 MiB）
+- [Windows x64 原生便携 ZIP（含 MCP）](https://github.com/evanlee666/film-rebate/releases/download/v3.5.8/Silverroom-v3.5.8-Windows-x64.zip)（80.67 MiB）
+- [PakePlus ZIP](https://github.com/evanlee666/film-rebate/releases/download/v3.5.8/Silverroom-v3.5.8-PakePlus.zip)（80.33 MiB，不含原生 MCP 和原生更新助手）
+- [SHA-256 校验清单](https://github.com/evanlee666/film-rebate/releases/download/v3.5.8/SHA256SUMS.txt)
 - [静态签名更新清单](https://github.com/evanlee666/film-rebate/releases/latest/download/update.json)
-- [银室 v3.5.2 正式发布页](https://github.com/evanlee666/film-rebate/releases/tag/v3.5.2)
+- [银室 v3.5.8 正式发布页](https://github.com/evanlee666/film-rebate/releases/tag/v3.5.8)
 
-> **旧版本升级提示（v3.4.6 及更早的 Windows 原生版）**：如果程序提示 GitHub API 403/429、找不到安装按钮，或点击更新后无法继续，请从上方下载 v3.5.2 完整安装包或原生便携 ZIP。原版 v3.4.1 存在更新锁未释放的缺陷，且可能遇到 API 限流；重新安装同一旧版本无法解决。先保存项目并退出旧版，安装新版或解压至独立普通软件目录，再打开新版确认项目恢复；请勿清除原照片或应用数据。完成这一次手动升级后，可使用 v3.5.2 的静态签名更新机制。
+> **旧版本升级提示（v3.4.6 及更早的 Windows 原生版）**：如果程序提示 GitHub API 403/429、找不到安装按钮，或点击更新后无法继续，请从上方下载 v3.5.8 完整安装包或原生便携 ZIP。原版 v3.4.1 存在更新锁未释放的缺陷，且可能遇到 API 限流；重新安装同一旧版本无法解决。先保存项目并退出旧版，安装新版或解压至独立普通软件目录，再打开新版确认项目恢复；请勿清除原照片或应用数据。完成这一次手动升级后，可使用静态签名更新机制。v3.5.1 与 v3.5.2 等兼容版本可直接升级至最新版本，无需逐个安装中间版本。
+
+### v3.5.8 更新内容
+
+- 优化 GPU 优先数字暗房渲染、多蒙版调色、黑白和彩色负片转换、首帧与导出体验，保留 16 位 TIFF 及线性 DNG 输出。
+- 对话修图支持复制复用以及参考图片和调色说明文件；支持 Codex、Claude Code、CodeBuddy 的兼容图片接口、离线仿色及 Gemini/视觉 API。其他接口根据实际能力提示。外部 AI 参考图及文本仅在用户选择附件、确认发送后传给所选接口。
+- 保留 32 款胶片模拟、MCP、项目参数和原始照片。极端 32 蒙版持续快速调参仍可能有偶发长帧。
+- 静态签名清单、SHA-256 和更新助手保持兼容；独立隔离验证 v3.5.2 与 v3.5.7 升级及项目保留。
 
 ### v3.5.2 更新内容
 
