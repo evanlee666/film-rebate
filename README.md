@@ -2,18 +2,25 @@
 
 银室是一款面向胶片摄影与数码摄影的 Windows 本地数字暗房。由原片边胶片边框编辑器发展而来，集真实底片反相、RAW 调色、数码仿胶片、135/120 边框、拍立得相纸和批量导出于一体。
 
-## 最新版本 v3.5.8
+## 最新版本 v3.7.0
 
 适用于 Intel 或 AMD 64 位 Windows 电脑。
 
-- [Windows x64 安装包（含 MCP）](https://github.com/evanlee666/film-rebate/releases/download/v3.5.8/Silverroom-3.5.8-Windows-x64-MCP.msi)（80.71 MiB）
-- [Windows x64 原生便携 ZIP（含 MCP）](https://github.com/evanlee666/film-rebate/releases/download/v3.5.8/Silverroom-v3.5.8-Windows-x64.zip)（80.67 MiB）
-- [PakePlus ZIP](https://github.com/evanlee666/film-rebate/releases/download/v3.5.8/Silverroom-v3.5.8-PakePlus.zip)（80.33 MiB，不含原生 MCP 和原生更新助手）
-- [SHA-256 校验清单](https://github.com/evanlee666/film-rebate/releases/download/v3.5.8/SHA256SUMS.txt)
+- [Windows x64 安装包（含 MCP）](https://github.com/evanlee666/film-rebate/releases/download/v3.7.0/Silverroom-3.7.0-Windows-x64-MCP.msi)（81.96 MiB）
+- [Windows x64 原生便携 ZIP（含 MCP）](https://github.com/evanlee666/film-rebate/releases/download/v3.7.0/Silverroom-v3.7.0-Windows-x64.zip)（81.93 MiB）
+- [PakePlus ZIP](https://github.com/evanlee666/film-rebate/releases/download/v3.7.0/Silverroom-v3.7.0-PakePlus.zip)（81.59 MiB，不含原生 MCP 和原生更新助手）
+- [SHA-256 校验清单](https://github.com/evanlee666/film-rebate/releases/download/v3.7.0/SHA256SUMS.txt)
 - [静态签名更新清单](https://github.com/evanlee666/film-rebate/releases/latest/download/update.json)
-- [银室 v3.5.8 正式发布页](https://github.com/evanlee666/film-rebate/releases/tag/v3.5.8)
+- [银室 v3.7.0 正式发布页](https://github.com/evanlee666/film-rebate/releases/tag/v3.7.0)
 
-> **旧版本升级提示（v3.4.6 及更早的 Windows 原生版）**：如果程序提示 GitHub API 403/429、找不到安装按钮，或点击更新后无法继续，请从上方下载 v3.5.8 完整安装包或原生便携 ZIP。原版 v3.4.1 存在更新锁未释放的缺陷，且可能遇到 API 限流；重新安装同一旧版本无法解决。先保存项目并退出旧版，安装新版或解压至独立普通软件目录，再打开新版确认项目恢复；请勿清除原照片或应用数据。完成这一次手动升级后，可使用静态签名更新机制。v3.5.1 与 v3.5.2 等兼容版本可直接升级至最新版本，无需逐个安装中间版本。
+> **旧版本升级提示（v3.4.6 及更早的 Windows 原生版）**：如果程序提示 GitHub API 403/429、找不到安装按钮，或点击更新后无法继续，请从上方下载 v3.7.0 完整安装包或原生便携 ZIP。原版 v3.4.1 存在更新锁未释放的缺陷，且可能遇到 API 限流；重新安装同一旧版本无法解决。先保存项目并退出旧版，安装新版或解压至独立普通软件目录，再打开新版确认项目恢复；请勿清除原照片或应用数据。完成这一次手动升级后，可使用静态签名更新机制。v3.5.1、v3.5.2 与 v3.5.8 等兼容版本可直接升级至最新版本，无需逐个安装中间版本。
+
+### v3.7.0 更新内容
+
+- 优化 GPU 优先 RAW、负片预览、缓存、照片切换及高位深导出。
+- 新增和优化蒙版局部曲线、色彩分级、裁切旋转、移去、修复与仿制；修复色相独立拖动及滑块零点停靠。
+- 优化完全退出后打开最近项目及修复工具首次使用；经典 RGB 胶片模拟仍为默认。
+- v3.5.8 可直接使用应用内签名更新，保留项目、原片与编辑设置；也可覆盖安装新版 MSI。
 
 ### v3.5.8 更新内容
 
@@ -45,7 +52,7 @@
 
 安装包已集成 MCP，无需单独下载。
 
-1. 安装 MCP 版，双击桌面的 **Silverroom (MCP)** 图标即可编辑照片。
+1. 安装 MCP 版，双击桌面的 **Silverroom** 图标即可编辑照片。
 2. 如需接入 Codex，把下面的配置加入 `config.toml`，并将用户名或安装目录替换为实际路径。
 3. 重启 Codex，在银室窗口授权要处理的图片。首次连接可以调用 `status` 查询授权状态。需要导出时，在银室选择本地目录。
 
