@@ -2,18 +2,25 @@
 
 银室是一款面向胶片摄影与数码摄影的 Windows 本地数字暗房。由原片边胶片边框编辑器发展而来，集真实底片反相、RAW 调色、数码仿胶片、135/120 边框、拍立得相纸和批量导出于一体。
 
-## 最新版本 v3.7.0
+## 最新版本 v3.7.1
 
 适用于 Intel 或 AMD 64 位 Windows 电脑。
 
-- [Windows x64 安装包（含 MCP）](https://github.com/evanlee666/film-rebate/releases/download/v3.7.0/Silverroom-3.7.0-Windows-x64-MCP.msi)（81.96 MiB）
-- [Windows x64 原生便携 ZIP（含 MCP）](https://github.com/evanlee666/film-rebate/releases/download/v3.7.0/Silverroom-v3.7.0-Windows-x64.zip)（81.93 MiB）
-- [PakePlus ZIP](https://github.com/evanlee666/film-rebate/releases/download/v3.7.0/Silverroom-v3.7.0-PakePlus.zip)（81.59 MiB，不含原生 MCP 和原生更新助手）
-- [SHA-256 校验清单](https://github.com/evanlee666/film-rebate/releases/download/v3.7.0/SHA256SUMS.txt)
+- [Windows x64 安装包（含 MCP）](https://github.com/evanlee666/film-rebate/releases/download/v3.7.1/Silverroom-3.7.1-Windows-x64-MCP.msi)（81.96 MiB）
+- [Windows x64 原生便携 ZIP（含 MCP）](https://github.com/evanlee666/film-rebate/releases/download/v3.7.1/Silverroom-v3.7.1-Windows-x64.zip)（81.93 MiB）
+- [PakePlus ZIP](https://github.com/evanlee666/film-rebate/releases/download/v3.7.1/Silverroom-v3.7.1-PakePlus.zip)（81.60 MiB，不含原生 MCP 和原生更新助手）
+- [SHA-256 校验清单](https://github.com/evanlee666/film-rebate/releases/download/v3.7.1/SHA256SUMS.txt)
 - [静态签名更新清单](https://github.com/evanlee666/film-rebate/releases/latest/download/update.json)
-- [银室 v3.7.0 正式发布页](https://github.com/evanlee666/film-rebate/releases/tag/v3.7.0)
+- [银室 v3.7.1 正式发布页](https://github.com/evanlee666/film-rebate/releases/tag/v3.7.1)
 
-> **旧版本升级提示（v3.4.6 及更早的 Windows 原生版）**：如果程序提示 GitHub API 403/429、找不到安装按钮，或点击更新后无法继续，请从上方下载 v3.7.0 完整安装包或原生便携 ZIP。原版 v3.4.1 存在更新锁未释放的缺陷，且可能遇到 API 限流；重新安装同一旧版本无法解决。先保存项目并退出旧版，安装新版或解压至独立普通软件目录，再打开新版确认项目恢复；请勿清除原照片或应用数据。完成这一次手动升级后，可使用静态签名更新机制。v3.5.1、v3.5.2 与 v3.5.8 等兼容版本可直接升级至最新版本，无需逐个安装中间版本。
+> **旧版本升级提示（v3.4.6 及更早的 Windows 原生版）**：如果程序提示 GitHub API 403/429、找不到安装按钮，或点击更新后无法继续，请从上方下载 v3.7.1 完整安装包或原生便携 ZIP。原版 v3.4.1 存在更新锁未释放的缺陷，且可能遇到 API 限流；重新安装同一旧版本无法解决。先保存项目并退出旧版，安装新版或解压至独立普通软件目录，再打开新版确认项目恢复；请勿清除原照片或应用数据。完成这一次手动升级后，可使用静态签名更新机制。v3.5.1、v3.5.2 与 v3.5.8 等兼容版本可直接升级至最新版本，无需逐个安装中间版本。
+
+### v3.7.1 更新内容
+
+- 优化真实 RAW 编辑预览、连续去色及整卷切换；按需全分辨率解码，保留原始尺寸 16 位 TIFF 和线性 DNG 导出。
+- 优化冷启动恢复最近项目、限制预览缓存大小并防止过期解码覆盖当前照片；独立实测 36 张 RAW（23 种不同原片内容）。
+- 修复径向蒙版普通点击误缩放、扩大中心附近拖移范围，外缘手柄仅负责调整尺寸。
+- v3.5.8 和 v3.7.0 的真实 RAW 项目已通过离线升级验收，保留原片、项目和曝光参数。
 
 ### v3.7.0 更新内容
 
